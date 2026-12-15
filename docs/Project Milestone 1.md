@@ -134,7 +134,7 @@ Game Design (References used to evaluate how our game will work):
 •Nintendo. (2020). Dr Kawashima's Brain Training for Nintendo Switch \[Video game\]. Nintendo. [https\://www\.nintendo.com/ph/switch/as3m/index.html](https://www.nintendo.com/ph/switch/as3m/index.html)   
 	\-Relevance: Inspires the sequence, pattern, and information recall drills along with the tracking of player accuracy.
 
-For the general structure, flow, and the functions of the code, we have decided to use past study guides such as Study Guide 4, which we used for libraries for easier calculations, Study Guide 7 for validations, and Study Guide 1 for Functions and Arguments. Additionally, we have also used the file from our last year’s project which we used as code for basis on formatting and lists. Other references that we can use are the presentations and the previous activities that we did which encompasses the learning methods that we can use for our current project. 
+For the general structure, flow, and the functions of the code, we have decided to use past study guides such as Study Guide 3, which we used for arrays and lists, Study Guide 7 for validations, and Study Guide 2 for iterativ structures. Additionally, we have also used the file from our last year’s project which we used as code for basis on formatting and lists. Other references that we can use are the presentations and the previous activities that we did which encompasses the learning methods that we can use for our current project. 
 
 StudyGuide2(IterativeStructures) [https\://mail.google.com/mail/u/0/\#inbox/FMfcgzQhWntKKMdQvfswjkqgnJMwJdGX?projector=1\&messagePartId=0.1](https://mail.google.com/mail/u/0/#inbox/FMfcgzQhWntKKMdQvfswjkqgnJMwJdGX?projector=1&messagePartId=0.1)
 
