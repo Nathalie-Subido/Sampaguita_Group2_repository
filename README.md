@@ -73,4 +73,3 @@ Built in Python using core CS2 concepts and standard libraries:
 - *Dispatch* (AdHoc Studio, 2025) — hacking minigames, point systems, and choice-driven outcomes
 - *Pony Island* (Daniel Mullins Games, 2016) — being trapped inside a deceptive arcade game
 - *Dr Kawashima's Brain Training for Nintendo Switch* (Nintendo, 2020) — sequence, pattern, and information recall drills and accuracy tracking
-```[cite: 1.2, 1.7]
