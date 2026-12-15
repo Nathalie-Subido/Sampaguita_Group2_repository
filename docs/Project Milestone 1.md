@@ -26,7 +26,7 @@ Many luck-based and pay-to-win games feel unfair because having an actual chance
 
 At the end of the project, the application should be able to: 
 
-\- Manage Records with Full CRUD & Storage: Create, view, update, search, filter, sort, and delete match and memory records using storage (JSON) with basic input validation.
+\- Manage Records with Full Storage: Create, view, update, search, filter, sort, and delete match and memory records using storage (JSON) with basic input validation.
 
 \- Generate Statistics & Progress Insights: Calculate summary statistics (such as win rates, exploit counts, average suspicion levels, memory scores, comparison between performances) and display trends so players can see what to improve to beat the game.
 
@@ -38,7 +38,7 @@ At the end of the project, the application should be able to:
 
 | Proposed Features | Description | Expected Output |
 | :---- | :---- | :---- |
-| Create Record | Adds a new round or memory challenge log (game mode, win or loss, score, exploits used, suspicion level, and memory accuracy) after validating proper data inputs (types, formats and allowed ranges) | A note saying the entry was saved, along with its ID and Main details (Mode, Outcome, and Key session). |
+| Create Record | Adds a new round or memory challenge log (game mode, win or loss, score, exploits used, suspicion level, and memory accuracy) after validating proper data inputs. | A note saying the entry was saved, along with its ID and Main details (Mode, Outcome, and Key session). |
 | Read/Display Records | Shows saved match results and memory logs (including total record counts) in a list or table so players can check past results and games. | A readable list or table of saved runs, or a message if there are no records saved yet.  |
 | Update Record | Lets users edit details on present entries such as their names, notes, numbers or some data and checks if the new inputs are valid | A message confirming the change and showing the update entry, or an error if the prompt is invalid. |
 | Delete Record | Deletes a selected entry from the list after asking the user to confirm |  A confirmation message that the record was removed and how many records are left.  |
@@ -66,9 +66,9 @@ At the end of the project, the application should be able to:
 
 Source of Data: Gameplay logs are generated when a player completes a minigame round such as Uno, Mini-Roulette, or Dice battles, it can also be generated during a memory challenge just like a sequence recall, information recall, pattern recognition, and memory training, along with notes or quick tips typed by players and fake or practice entries we make while testing the game so we have data to test the features before players play it, like by using JSON records.
 
-Proposed Data Storage Format: In order to store a list of session records, we can use a JSON file that is also loaded at a program startup and saved when saving or quitting, with safe handling if the file is missing or empty.
+Proposed Data Storage Format: In order to store a list of session records, we can use a JSON file that is also loaded at a program startup and saved when saving or quitting, with proper handling if the file is missing or empty.
 
-Data Privacy Considerations: No real \-world personal information such as real names, addresses, contact details, or passwords are required. Session IDs use anonymous codes and records are stored locally in JSON files without transfer.
+Data Privacy Considerations: No real world personal information such as real names, addresses, contact details, or passwords are required. Session IDs use anonymous codes and records are stored locally in JSON files without transfer.
 
 **VII. Integration of Programming Concepts**
 
