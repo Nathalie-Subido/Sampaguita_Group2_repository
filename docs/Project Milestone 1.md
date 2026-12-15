@@ -26,11 +26,11 @@ Many luck-based and pay-to-win games feel unfair because having an actual chance
 
 At the end of the project, the application should be able to: 
 
-\- Manage Records with Full CRUD & Storage: Create, view, update, search, filter, sort, and delete match and memory records using persistent storage (such as JSON) with basic input validation.
+\- Manage Records with Full CRUD & Storage: Create, view, update, search, filter, sort, and delete match and memory records using storage (JSON) with basic input validation.
 
 \- Generate Statistics & Progress Insights: Calculate summary statistics (such as win rates, exploit counts, average suspicion levels, memory scores, comparison between performances) and display trends so players can see what to improve to beat the game.
 
-\- Apply Core CS2 Concepts: Structure program features using functions with arguments, loops/iterative control structures, Python lists, and suitable Python libraries and also helps with data management, processing, and statistics. 
+\- Apply Core CS2 Concepts: Structure program features using functions with arguments, loops or iterative control structures, Python lists, and suitable Python libraries and also helps with data management, processing, and statistics. 
 
  \- Run Skill-Based Exploit & Memory Challenges: Let players play rigged card, roulette, and dice rounds using exploits while managing suspicion risk, along with sequence, information, and pattern memory challenges where logic and pattern recognition gives you an advantage.
 
@@ -61,7 +61,7 @@ At the end of the project, the application should be able to:
 | exploit\_used | integer | How many exploits/cheats were used during the run that is more than or equal to 0  | 3 |
 | suspicion\_level | integer | Ending or average suspicion level during the session that is more than or equal to 0\.  | 35 |
 | combo\_streak | integer | Highest combo or loop streak reached that is more than or equal to 0\.  | 2 |
-| memory\_score | float | Accuracy or score from memory challenges which ranges 0.0 to 10.0. | 85.0 |
+| memory\_score | float | Accuracy or score from memory challenges which ranges 0.0 to 100.0. | 85.0 |
 | notes | string | Short note on how the run went or what to fix or a reflection on the overall experience. | Used Flip and Super Swipe Cleanly |
 
 Source of Data: Gameplay logs are generated when a player completes a minigame round such as Uno, Mini-Roulette, or Dice battles, it can also be generated during a memory challenge just like a sequence recall, information recall, pattern recognition, and memory training, along with notes or quick tips typed by players and fake or practice entries we make while testing the game so we have data to test the features before players play it, like by using JSON records.
@@ -98,7 +98,7 @@ Showing Startup (load JSON data) \-\> main menu loop \-\> selected operations \-
 | **Strongest and Weakest game modes** | mode (Uno, Mini-Roulette, Dice Battles), outcome(“Win” or “Loss” | Count the total wins and total games played for each mode to calculate the win rate percentage, showing which rigged game the player beats easily and which one needs more practice.  |
 | **Exploit Efficiency vs. Suspicion Risk**  | Exploit\_used, suspicion\_level, and outcome | Compare the average exploit\_used and ending suspicion\_level in “Win” rounds versus “Loss” rounds (like losing from a Mainframe Overload) to help players find the safest number of cheats to use without getting caught. |
 | **Memory Improvement Over Time**  | date, mode (Sequence Recall, Information Recall, Pattern Recognition, Memory Training), and memory\_score | Group memory drill logs by mode and sort them by date to calculate the average memory\_score and check if accuracy is going up over time. |
-| **Offensive Power & Combo Consistency**  | damage, combo\_streak, and mode | Find the average damage dealt to the Robot/mainframe and identify the highest combo\_strak reached across sessions to show how well the player chains smart moves together. |
+| **Offensive Power & Combo Consistency**  | damage, combo\_streak, and mode | Find the average damage dealt to the Robot/mainframe and identify the highest combo\_streak reached across sessions to show how well the player chains smart moves together. |
 | **Most Effective Strategies & Habits**  | notes, outcome, and exploit\_used | Review player notes alongside winning runs to spot which specific exploit combos work best and what mistakes to fix next. |
 
 **X. Project Task Schedule** 
@@ -110,7 +110,7 @@ Showing Startup (load JSON data) \-\> main menu loop \-\> selected operations \-
 | **Application Design** | **All Members: Nathalie, Brentt, & Xyrene** | **12/11/2026** | **Program, Flowchart, Wireframes, and Game Logic Design** |
 | **Proposal Development** | **All Members: Nathalie, Brentt, & Xyrene** | **12/14/26** | **Finalized Project Milestone 1 proposal draft for submission** |
 | **Repository Set up** | **Xyrene** | **12/14/2026** | **Initialized GitHub repository with folder structure and README** |
-| **Program Development** | **All Members: Nathalie, Brentt, & Xyrene** | **3rd Quartet** | **Functional Python Game with JSON storage and Stats** |
+| **Program Development** | **All Members: Nathalie, Brentt, & Xyrene** | **3rd Quarter** | **Functional Python Game with JSON storage and Stats** |
 | **Testing and Debugging** | **Brentt & Nathalie** | **3rd Quarter** | **Tested, Error-free program with validated inputs** |
 | **Documentation** | **All Members: Nathalie, Brentt, & Xyrene** | **4th Quarter** | **Completed code documentation and Final Project Report** |
 | **Final Presentation** | **All Members: Nathalie, Brentt & Xyrene** | **4th Quarter** | **Presentation and live game demonstration** |
