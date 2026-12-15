@@ -55,7 +55,7 @@ Each round or memory challenge is saved locally in a JSON file (such as `data/se
 - `exploit_used` (integer): Number of exploits used
 - `suspicion_level` (integer): Suspicion level during or after the run
 - `combo_streak` (integer): Best combo or loop streak
-- `memory_score` (floar): Memory challenge score or accuracy
+- `memory_score` (float): Memory challenge score or accuracy
 - `notes` (string): Short note about the run
 
 ## Programming Concepts & Planned Stack
