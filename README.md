@@ -74,8 +74,3 @@ Built in Python using core CS2 concepts and standard libraries:
 - *Pony Island* (Daniel Mullins Games, 2016) — being trapped inside a deceptive arcade game
 - *Dr Kawashima's Brain Training for Nintendo Switch* (Nintendo, 2020) — sequence, pattern, and information recall drills and accuracy tracking
 ```[cite: 1.2, 1.7]
-
-<ElicitationsGroup message="How would you like to build on this README?">
-  <Elicitation label="Add installation, run, and folder structure sections" query="Expand the README with planned folder structure, Python run instructions, and sample JSON usage."/>
-  <Elicitation label="Trim into a shorter GitHub overview" query="Condense the README into a shorter, punchier version suited for a class project repository."/>
-</ElicitationsGroup>
